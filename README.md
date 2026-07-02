@@ -15,7 +15,7 @@
 ---
 
 ## 🔗 Portfolio
-🌐 https://HAPPY-JM.github.io
+🌐 https://happy-jm-portfolio.vercel.app
 
 ---
 
@@ -26,7 +26,7 @@
   <img src="https://skillicons.dev/icons?i=vue,react,ts,js,pinia,vite,html,css,scss,tailwind&theme=light"/>
 </p>
 
-> Vue 3 · React 19 · TypeScript · Vite · Pinia · AG Grid · AG Charts · DevExtreme · React Hook Form · Zod · DnD Kit
+> Vue 3 · React · TypeScript · Pinia · Vite · AG Grid · AG Charts · DevExtreme
 
 ---
 
