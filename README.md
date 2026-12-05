@@ -53,6 +53,27 @@ A Korean language web service that connects standard Korean with regional dialec
 
 [Try OK-marble](https://ok-marble.vercel.app/)
 
+### [Samoiro / 사장님의 1분 경영회의](https://github.com/samoiro/hackathon)
+
+A team hackathon project that turns public data into a one-minute weekly briefing for small restaurant owners: what changed around the store this week, and what to prepare first.
+
+- Search a store by name; the industry is filled in from the place category, and the server collects **nearby cultural events (1.5 km, next 7 days), ingredient price trends, the weather forecast, real-time area congestion, and government support programs**.
+- The server computes every number (distance, price change, prepare-by date); the LLM only writes the action cards, and each card cites the evidence it came from.
+- One dashboard puts the week's key changes, AI-recommended tasks, and a shared checklist on top, followed by events, prices, area status, and support programs, with dark mode and layouts that adapt to the content width.
+- **My part:** evidence collectors and the analysis API in Spring Boot, the FastAPI AI-server integration, switching the weather source to the Korea Meteorological Administration forecast, and a usability-focused redesign of the dashboard UI.
+
+**Built with:** React 19 · TypeScript · Vite · Ant Design · Tailwind CSS · TanStack Query · Spring Boot · PostgreSQL / PostGIS · FastAPI · OpenAI
+
+**Desktop**
+
+<!-- 영상: samoiro-pc.mp4 를 여기에 끌어다 놓기 -->
+
+**Mobile**
+
+<!-- 영상: samoiro-mobile.mp4 를 여기에 끌어다 놓기 -->
+
+[View the repository](https://github.com/samoiro/hackathon)
+
 ---
 
 ## Tech Stack
