@@ -66,11 +66,11 @@ A team hackathon project that turns public data into a one-minute weekly briefin
 
 **Desktop**
 
-<!-- 영상: samoiro-pc.mp4 를 여기에 끌어다 놓기 -->
+https://github.com/user-attachments/assets/d00fd757-8c79-453e-8dcd-fb59c8c9ead0
 
 **Mobile**
 
-<!-- 영상: samoiro-mobile.mp4 를 여기에 끌어다 놓기 -->
+https://github.com/user-attachments/assets/3fb24ba5-758e-4c20-b3b8-e65a8ab8f363
 
 [View the repository](https://github.com/samoiro/hackathon)
 
