@@ -51,4 +51,4 @@ A web service for Korean regional dialects: 21,426 entries across 18 regions, wi
   <img src="https://skillicons.dev/icons?i=vue,react,ts,java,spring,postgres,python,aws,docker&theme=light" alt="Vue, React, TypeScript, Java, Spring, PostgreSQL, Python, AWS, and Docker" />
 </p>
 
-Vue 3 · React · TypeScript · Spring Boot · PostgreSQL · Python · Airflow · AWS · ERP integration · LLM agents
+Vue 3 · React · TypeScript · AG Grid · Spring Boot · PostgreSQL · Python · Airflow · AWS Bedrock · ERP integration · LLM agents · Playwright · Storybook
